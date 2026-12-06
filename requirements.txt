@@ -1,0 +1,11 @@
+# Runtime only. Python 3.12, Windows x64.
+# Install with install_offline.bat; that script never uses an index.
+PySide6-Essentials==6.8.3
+numpy==2.2.6
+sounddevice==0.5.1
+vosk==0.3.45
+ctranslate2==4.6.0
+sentencepiece==0.2.0
+sacremoses==0.1.1
+# CTranslate2 4.6 uses pkg_resources; available in this pinned version.
+setuptools==78.1.1
